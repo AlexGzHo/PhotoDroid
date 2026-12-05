@@ -276,20 +276,12 @@ public class PhotoCraftActivity extends NativeActivity {
         welcomeShownInProcess = true;
 
         final boolean isFa = isPersianDeviceLocale();
-        final String titleText = "PhotoDroid";
-        final String bodyText = isFa
-                ? "این برنامه پورت‌شده‌ی غیررسمیِ پروژه PhotoCraft هست برای اندروید.\n\n"
-                  + "این برنامه کاملاً رایگان هست و اگر دوست داشتید می‌تونید دونیتم کنید و از این لینک، لینک دونیت از دارامت (برای کاربران داخل ایران) و آدرس کیف پول گذاشته شده:"
-                : "This app is an unofficial Android port of the PhotoCraft project.\n\n"
-                  + "This app is completely free, and if you'd like, you can donate to support me. Through this link, both a Daramet donation link (for users in Iran) and wallet addresses are provided:";
-        final String linkCardTitle = isFa
-                ? "لینک دونیت (دارامت و آدرس کیف پول)"
-                : "Donate (Daramet & Wallet Address)";
-        final String thanksText = isFa
-                ? "از همراهی شما ممنونم."
-                : "Thank you for your support.";
-        final String closeLabel = isFa ? "بستن" : "Close";
-        final String dontShowLabel = isFa ? "دیگر نمایش نده" : "Don't show again";
+        final String titleText = getString(R.string.welcome_title);
+        final String bodyText = getString(R.string.welcome_message);
+        final String linkCardTitle = getString(R.string.welcome_donate_card_title);
+        final String thanksText = getString(R.string.welcome_thanks);
+        final String closeLabel = getString(R.string.welcome_close);
+        final String dontShowLabel = getString(R.string.welcome_dont_show_again);
 
         Dialog dialog = new Dialog(this);
         dialog.requestWindowFeature(Window.FEATURE_NO_TITLE);
