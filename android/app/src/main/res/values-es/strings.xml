@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PhotoDroid</string>
+    <string name="welcome_title">PhotoDroid</string>
+    <string name="welcome_message">Esta aplicación es una adaptación no oficial de PhotoCraft para Android.\n\nLa aplicación es completamente gratuita. Si lo desea, puede hacer una donación para apoyar mi trabajo. En este enlace encontrará una opción de donación mediante Daramet (para usuarios de Irán) y direcciones de billeteras:</string>
+    <string name="welcome_donate_card_title">Donar (Daramet y dirección de billetera)</string>
+    <string name="welcome_thanks">Gracias por su apoyo.</string>
+    <string name="welcome_close">Cerrar</string>
+    <string name="welcome_dont_show_again">No volver a mostrar</string>
+</resources>
